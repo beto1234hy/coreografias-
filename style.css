@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(100,100,100,0.5);
+  padding: 40px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.frase {
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.info, .generos {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.circulos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.circulo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.btn-mic {
+  display: block;
+  margin: 50px auto;
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+  padding: 20px;
+  background: silver;
+  color: black;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+}

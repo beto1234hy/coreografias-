@@ -1,0 +1,101 @@
+/* RESET Y FUENTES */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow-x: hidden;
+  height: 100vh;
+  background: linear-gradient(-45deg, #9a03ab, #003ca4, #891003, #6912d3);
+  background-size: 400% 400%;
+  animation: gradientAnim 15s ease infinite;
+}
+
+/* ANIMACIÓN DEL GRADIENTE */
+@keyframes gradientAnim {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* FORMULARIO */
+form {
+  background: rgba(0,0,0,0.7); /* semitransparente */
+  margin: 40px auto;
+  padding: 30px;
+  width: 90%;
+  max-width: 650px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* INPUTS Y SELECT */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: transparent;
+  border: 1px solid #ccc;
+  color: white;
+  border-radius: 8px;
+}
+
+/* LABELS */
+.generos label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* PAQUETES */
+.package {
+  border: 1px solid silver;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.package:hover {
+  background: rgba(0, 120, 255, 0.4);
+}
+
+.package.selected {
+  background: rgba(0, 120, 255, 0.6);
+}
+
+/* BOTONES */
+button {
+  width: 100%;
+  padding: 15px;
+  background: silver;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0a4;
+  color: white;
+}
+
+/* RESULTADO */
+#resultado {
+  margin: 30px;
+}
+
+/* TARJETA DE COREÓGRAFO */
+#tarjeta-coreografo {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  margin: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+.hidden {
+  display: none;
+}
